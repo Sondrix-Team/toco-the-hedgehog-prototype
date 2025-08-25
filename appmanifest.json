@@ -1,0 +1,30 @@
+{
+	"name": "Toco the Hedgehog Prototype",
+	"short_name": "Toco the Hedgehog Prototype",
+	"description": "The prototype for Toco the hedgehog.",
+	"start_url": "index.html",
+	"display": "fullscreen",
+	"orientation": "landscape",
+	"background_color": "#000000",
+	"icons": [
+		{
+			"src": "icons/Desktop Icon.png",
+			"sizes": "16x16",
+			"type": "image/png"
+		}
+	],
+	"screenshots": [
+		{
+			"src": "icons/Snapshot - 2025-03-07T115656.191.png",
+			"sizes": "1272x720",
+			"type": "image/png",
+			"form_factor": "wide"
+		},
+		{
+			"src": "icons/Snapshot - 2025-03-07T115204.009.png",
+			"sizes": "1272x720",
+			"type": "image/png",
+			"form_factor": "wide"
+		}
+	]
+}
